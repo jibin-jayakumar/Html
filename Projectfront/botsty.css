@@ -1,0 +1,127 @@
+#hed1{
+    color: rgb(16, 9, 4);
+    font-size: 70px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: beige;
+}
+
+
+#box .navbar {
+    margin-top:-12px;
+    background-color: beige !important;
+}
+
+#box .navbar .nav-link {
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+#box .navbar .nav-link:hover {
+    color: #000000 !important;
+    transform: translateY(-0.5px); 
+}
+
+#box1{
+    display:flex;
+    justify-content:center;
+    padding: 60px;
+}
+
+
+.carousel {
+    padding:20px;
+}
+
+.promo-banner .container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;  
+    text-align: left;      
+}
+
+
+.carousel-caption {
+    text-align: right;
+    right: 1%;
+    left: auto;
+    background: rgba(134, 3, 123, 0.666);
+    padding:15px;
+    border-radius: 8px;
+}
+
+
+.footer{
+    margin-left: 110px;
+    padding: 20px;
+}
+
+
+
+
+.flex1 {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.flex1 .card {
+    width: 18rem;
+    max-height: 420px; /* Comfortable height */
+    display: flex;
+    flex-direction: column;
+}
+
+.flex1 .card-img-top {
+    height: 160px; /* Smaller image */
+    object-fit: cover;
+}
+
+.flex1 .card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+/* Text area with scroll */
+.flex1 .card-text {
+    flex-grow: 1;
+    overflow-y: auto;
+    max-height: 120px; /* Scroll appears when text exceeds this */
+    margin-bottom: 1rem;
+}
+
+/* Button stays at bottom */
+.flex1 .btn {
+    margin-top: auto;
+}
+
+
+
+.full-width-footer {
+    width: 100vw !important;
+    margin-left: calc(-50vw + 50%) !important;
+    position:relative;
+    left: 50%;
+    right: 50%;
+}
+
+Or use this on your footer
+footer {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    
+}
+
+
+.cart-icon {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart" viewBox="0 0 16 16"><path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>');
+    background-repeat: no-repeat;
+    padding-left: 20px;
+    background-position: left center;
+}
+
